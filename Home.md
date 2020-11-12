@@ -1,0 +1,1 @@
+Please see the [usage documentation](https://community.ibm.com/community/user/hybriddatamanagement/blogs/sai-ram-akhil-ravuri1/2020/11/11/vs-code-extension-for-db2-connect).
